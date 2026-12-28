@@ -28,6 +28,9 @@
 		"version-bump-prompt": "^6.0.3",
 		"yarn": "^1.22.4"
 	},
+	"resolutions": {
+		"**/external-editor/tmp": "^0.2.6"
+	},
 	"keywords": [
 		"deno"
 	],
